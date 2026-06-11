@@ -1,0 +1,22 @@
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime and dependency folders should not appear in this portfolio repo
+node_modules/
+dist/
+build/
+coverage/
+uploads/
+logs/
+
+# Secrets and private config
+.env
+.env.*
+*.pem
+*.key
+*token*
+project.private.config.json
+
